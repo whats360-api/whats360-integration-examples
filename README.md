@@ -26,7 +26,7 @@ Dashboard-only features (bots, SMS gateway pages, Persona, external data sources
 | OTP message (Node.js) | REST API | [otp-message.js](otp-message.js) | Unit-tested with a fake fetch, not live |
 | Payment notification (provider-agnostic) | REST API | [payment-notification.js](payment-notification.js) | Unit-tested with a fake fetch, not live |
 | CRM forward of incoming WhatsApp messages | Outgoing webhook | [crm-forward.js](crm-forward.js) | Unit-tested with a fake fetch, not live |
-| Google Sheets new-row notification (Apps Script) | REST API | [sheets-apps-script.md](sheets-apps-script.md) | Not executed, not live-tested |
+| Google Apps Script manual request (no row automation) | REST API | [sheets-apps-script.md](sheets-apps-script.md) | Local mock tests only; not run in Apps Script or live |
 
 Payment verification depends on your payment provider's own API. These examples only send the WhatsApp message after you have confirmed payment yourself.
 
