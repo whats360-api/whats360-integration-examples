@@ -27,6 +27,7 @@ Dashboard-only features (bots, SMS gateway pages, Persona, external data sources
 | Payment notification (provider-agnostic) | REST API | [payment-notification.js](payment-notification.js) | Unit-tested with a fake fetch, not live |
 | CRM forward of incoming WhatsApp messages | Outgoing webhook | [crm-forward.js](crm-forward.js) | Unit-tested with a fake fetch, not live |
 | Google Apps Script manual request (no row automation) | REST API | [sheets-apps-script.md](sheets-apps-script.md) | Local mock tests only; not run in Apps Script or live |
+| Google Sheets row queue with consent and durable attempt ledger | REST API | [sheets-row-queue.md](sheets-row-queue.md) | 15 local mock checks; not run in Apps Script or live |
 
 Payment verification depends on your payment provider's own API. These examples only send the WhatsApp message after you have confirmed payment yourself.
 
