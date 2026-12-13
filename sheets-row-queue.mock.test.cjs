@@ -3,7 +3,7 @@ const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const source = fs.readFileSync(process.argv[2] || 'sheets-row-queue.gs', 'utf8');
 const header = ['record_id','recipient_digits','consent','message','ready'];
-const row = (id='r1', consent='YES', ready='YES') => [id,'201234567890',consent,'Hello & مرحبا',ready];
+const row = (id='r1', consent='YES', ready='YES') => [id,'201030741766',consent,'Hello & مرحبا',ready];
 const cfg = {spreadsheetId:'TEST_ONLY',sheetName:'Whats360Queue',dryRun:false,maxRecords:500};
 function harness(rows=[header,row()], options={}) {
   const data = {WHATS360_TOKEN:'FAKE_ONLY&',WHATS360_INSTANCE_ID:'FAKE_DEVICE'};
