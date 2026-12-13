@@ -9,7 +9,7 @@ const cfgWith = (calls) => ({ token: 'T', instanceId: 'D', fetchImpl: async (url
 
 test('otp is 6 digits and sent through send-text, hash only returned', async () => {
   assert.match(makeOtp(), /^\d{6}$/);
-  const calls = []; const r = await sendOtp(cfgWith(calls), '201234567890');
+  const calls = []; const r = await sendOtp(cfgWith(calls), '201030741766');
   const msg = new URL(calls[0].url).searchParams.get('msg');
   const code = msg.match(/\d{6}/)[0];
   assert.strictEqual(r.hash, hashOtp(code, r.salt));
