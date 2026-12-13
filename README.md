@@ -18,6 +18,8 @@ flowchart LR
 ## CRM and dashboard feature docs
 Dashboard-only features (bots, SMS gateway pages, Persona, external data sources, professional embedding, CRM statuses) are documented in [crm/](crm/README.md). They are descriptions of dashboard pages, not API endpoints or tested code.
 
+See [dashboard workflows](dashboard-workflows.md) to choose between bots, data collection, Persona, conversation rules, and external data sources.
+
 ## Examples
 | Use case | Route | File | Status |
 |---|---|---|---|
